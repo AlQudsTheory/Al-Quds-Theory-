@@ -29,7 +29,7 @@ Donde cada variable representa una categoría analítica y operativa:
 * **Descentrar el Poder Teórico:** Desplazar las academias occidentales (realistas y liberales) como las únicas autorizadas para dictar el orden político global.
 * **Neutralizar la Dependencia Narrativa:** Establecer plataformas e instituciones propias para articular la defensa de los derechos de los pueblos soberanos.
 * **Estructurar la Multipolaridad:** Demostrar que la estabilidad del sistema internacional depende de la resolución justa del eje palestino.
-# Geopolitical Chalkboard: Anti-Colonialist Counter-Geopolitics Theory of Al-Quds
+# Geopolitical Chalkboard: Anti-Colonialist Counter-Geopolitics Theory of Al-Quds [ T : Q → ( CG ⇄ A ) ⇐ H ]
 
 <table width="100%">
   <tr>
@@ -52,7 +52,7 @@ Donde cada variable representa una categoría analítica y operativa:
 
 ### Project Details
 * **Title:** Geopolitical Chalkboard of the Anti-Colonialist Counter-Geopolitics Theory of Al-Quds and its Al-Quds Decolonial Synthesis Model
-* **Dimensions:** 4.20 meters x 2.40 meters (constructed utilizing 10 meters of black chalkboard)
+* **Dimensions:** 4.60 meters x 2.40 meters (constructed utilizing 10 meters of black chalkboard)
 * **Author & Creator:** Abu Faisal Sergio Tapia, Senior Geopolitical Expert and Theorist on West Asia and Palestine
 * **Execution:** Entirely handwritten, developed, and assembled by the author
 * 
@@ -69,7 +69,7 @@ Este trabajo está bajo una [Licencia Creative Commons Atribución-CompartirIgua
 
 ### Cómo citar este trabajo
 
-Si utilizas la Teoría de Al-Quds o su fórmula matemática en investigaciones, artículos o proyectos, por favor utiliza el siguiente formato de citación académica:
+Si utilizas la Teoría de Al-Quds o su Modelo de Síntesis Decolonial de Al-Quds [ T : Q → ( CG ⇄ A ) ⇐ H ] en investigaciones, artículos o proyectos, por favor utiliza el siguiente formato de citación académica:
 
 **Formato APA:**
 > Tapia, A. F. S. (2026). *Teoría Contra-Geopolítica Anticolonialista de Al-Quds: Marco de Síntesis Decolonial de Asia Occidental*. Repositorio GitHub: AlQudsTheory/Al-Quds-Theory-. https://github.com

@@ -1,4 +1,4 @@
-# Teoría Contra-Geopolítica Anticolonialista de Al-Quds y su Modelo de Síntesis Decolonial de Al-Quds 
+# Teoría Contra-Geopolítica Anticolonialista de Al-Quds y su Modelo de Síntesis Decolonial de Al-Quds [ T : Q → ( CG ⇄ A ) ⇐ H ]
 
 ---
 
@@ -12,7 +12,7 @@ El modelo postula que la descolonización de la región de Asia Occidental es el
 ### II. El Modelo de Síntesis Decolonial de Al-Quds 
 Para sistematizar las dinámicas de poder, dominación y resistencia, la teoría traduce el comportamiento geopolítico mediante un modelo de síntesis formal:
 
-[T=Q•{CG + A} / H]
+[ T : Q → ( CG ⇄ A ) ⇐ H ]
 
 
 Donde cada variable representa una categoría analítica y operativa:
